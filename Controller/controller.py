@@ -1,0 +1,22 @@
+import tkinter as tk
+from tkinter import END, ttk
+import tkinter.messagebox as messagebox
+
+class proyectoPomodoro ():
+    def __init__(self):
+        pass
+
+    def viewFront(self):
+
+        def mientras():
+            pass
+
+    root = tk.TK()
+    root.title("ProyectoPomodoro")
+    root.geometry("600x400")
+    frm = ttk.Frame(root, padding = 20)
+    frm.grid(row = 0, column = 0, sticky = "nsew")
+    titleView = ttk.Label(frm, text = "Encoder Base 64", font = ("Helvetica", 16, "bold"))
+    titleView.grid(row = 0, columnspan = 2, pady = 10, padx = 60)
+
+    root.mainloop()
