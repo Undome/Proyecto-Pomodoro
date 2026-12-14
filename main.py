@@ -1,3 +1,3 @@
 from Controller.controller import proyectoPomodoro
 
-proyectoPomodoro().viewfront()
+proyectoPomodoro().viewFront()
