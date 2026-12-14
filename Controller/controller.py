@@ -11,12 +11,15 @@ class proyectoPomodoro ():
         def mientras():
             pass
 
-    root = tk.TK()
+    root = tk.Tk()
     root.title("ProyectoPomodoro")
     root.geometry("600x400")
     frm = ttk.Frame(root, padding = 20)
     frm.grid(row = 0, column = 0, sticky = "nsew")
-    titleView = ttk.Label(frm, text = "Encoder Base 64", font = ("Helvetica", 16, "bold"))
-    titleView.grid(row = 0, columnspan = 2, pady = 10, padx = 60)
+    titleView = ttk.Label(frm, text = "Pomodoro Proyect", font = ("Helvetica", 16, "bold"))
+    titleView.grid(row = 0, columnspan = 2, pady = 10, padx = 175)
 
+
+    salirButton = ttk.Button(frm, text = "Salir", command = root.destroy)
+    salirButton.grid(row = 10, columnspan = 2, pady = 10)
     root.mainloop()
