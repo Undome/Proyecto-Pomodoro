@@ -8,7 +8,10 @@ class proyectoPomodoro ():
 
     def viewFront(self):
 
-        def mientras():
+        def pomodoro():
+            pass
+
+        def reset():
             pass
 
     root = tk.Tk()
@@ -20,9 +23,9 @@ class proyectoPomodoro ():
     titleView.grid(row = 0, columnspan = 2, pady = 10, padx = 175)
 
     startButton = ttk.Button(frm, text = "Iniciar", command = "")
-    startButton.grid(row = 9, column = 1, pady = 10)
+    startButton.grid(row = 9, column = 0, pady = 10)
     resetButton = ttk.Button(frm, text = "Reset", command = "")
-    resetButton.grid(row = 9, column = 2, pady = 10)
+    resetButton.grid(row = 9, column = 1, pady = 10)
     salirButton = ttk.Button(frm, text = "Salir", command = root.destroy)
     salirButton.grid(row = 10, columnspan = 2, pady = 10)
     root.mainloop()
